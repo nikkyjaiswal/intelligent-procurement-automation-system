@@ -1,0 +1,20 @@
+# macOS system files
+.DS_Store
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
